@@ -1,3 +1,15 @@
+
+
+
+
+https://github.com/user-attachments/assets/fb3f7d24-6e80-4edf-b989-3ae97bf4dcd3
+
+
+
+
+
+https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262
+
 ﻿# FrameForge (Beta)
 
 **By Oajdeept || SingedBeet**
