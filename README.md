@@ -1,16 +1,4 @@
-
-
-
-
-https://github.com/user-attachments/assets/fb3f7d24-6e80-4edf-b989-3ae97bf4dcd3
-
-
-
-
-
-https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262
-
-﻿# FrameForge (Beta)
+# FrameForge (Beta)
 
 **By Oajdeept || SingedBeet**
 
@@ -23,7 +11,7 @@ https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262
 
 ## Promo & Live Walkthrough Videos
 
-- **[FrameForge_Promo_20s.mp4](FrameForge_Promo_20s.mp4)** — 20-second 1080p studio promo
+- [**[FrameForge_Promo_20s.mp4]](https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262)(FrameForge_Promo_20s.mp4)** — 20-second 1080p studio promo
 - **[FrameForge_Live_Walkthrough.mp4](FrameForge_Live_Walkthrough.mp4)** — Real live app walkthrough
 
 ---
