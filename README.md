@@ -11,8 +11,9 @@
 
 ## Promo & Live Walkthrough Videos
 
-- [**[FrameForge_Promo_20s.mp4]](https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262)(FrameForge_Promo_20s.mp4)** — 20-second 1080p studio promo
+
 - **[FrameForge_Live_Walkthrough.mp4](FrameForge_Live_Walkthrough.mp4)** — Real live app walkthrough
+- https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262
 
 ---
 
