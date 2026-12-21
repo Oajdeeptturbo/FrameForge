@@ -12,10 +12,12 @@
 ## Promo & Live Walkthrough Videos
 
 
-- **[FrameForge_Live_Walkthrough.mp4](FrameForge_Live_Walkthrough.mp4)** — Real live app walkthrough
-https://github.com/user-attachments/assets/db5f1d22-1c8a-4ce9-8013-079bf8a26262
 
----
+
+
+https://github.com/user-attachments/assets/c4444559-ed10-4859-9579-45ecd08bed64
+
+
 
 ## Download & Quick Start
 
